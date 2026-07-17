@@ -3,11 +3,23 @@
   "displayName": "Peek unescaped JSON",
   "description": "Peek decoded JSON stored inside escaped JSON strings",
   "version": "0.0.1",
+  "publisher": "bearpro",
+  "license": "GPL-3.0-only",
   "engines": {
     "vscode": "^1.125.0"
   },
   "categories": [
     "Other"
+  ],
+  "keywords": [
+    "json",
+    "jsonc",
+    "jsonl",
+    "escaped json",
+    "escaped",
+    "unescape",
+    "peek",
+    "preview"
   ],
   "activationEvents": [
     "onLanguage:json",
@@ -20,7 +32,7 @@
       {
         "command": "peek-unescaped-json.peek",
         "title": "Peek unescaped",
-        "category": "Peek unescaped json"
+        "category": "Peek unescaped JSON"
       }
     ],
     "configuration": {
