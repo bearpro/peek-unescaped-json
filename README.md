@@ -1,16 +1,15 @@
 # Peek unescaped JSON
 
+VS Code extensions that allows you to peek unescaped JSON
+
 ## Features
 
-Run **Peek unescaped** while the cursor is inside a JSON string value that
-contains an escaped JSON object or array. The extension opens the decoded,
-formatted value in a Peek editor.
+The main feature of this project is to allow you to do this:
 
-For JSON, JSONC, and JSONL documents, a **Peek unescaped** CodeLens is shown
-above eligible properties. The Peek document uses the property name as its
-title.
+![Unescaped json string node opened in peel editor](./assets/main-feature.jpg)
 
-## Requirements
+You can either use code lens button to open unescaped json, or you can use
+command "Peek unescaped".
 
 ## Extension Settings
 
@@ -20,3 +19,5 @@ title.
 ## Known Issues
 
 ## Release Notes
+
+- 0.1.0 - A one-evening project initial release.

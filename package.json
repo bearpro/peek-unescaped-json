@@ -26,7 +26,20 @@
     "onLanguage:jsonc",
     "onLanguage:jsonl"
   ],
+
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bearpro/peek-unescaped-json"
+  },
+
+  "bugs": {
+    "url": "https://github.com/bearpro/peek-unescaped-json/issues"
+  },
+
+  "homepage": "https://github.com/bearpro/peek-unescaped-json#readme",
+
   "main": "./out/extension.js",
+
   "contributes": {
     "commands": [
       {
