@@ -31,3 +31,8 @@ jobs:
 
       - name: Upload VSIX artifact
         uses: actions/upload-artifact@v4
+        with:
+          name: peek-unescaped-json-vsix
+          path: peek-unescaped-json.vsix
+          if-no-files-found: error
+          retention-days: 14
