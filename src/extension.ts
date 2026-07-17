@@ -299,7 +299,7 @@ export function createUnescapeCodeLenses(
 		lenses.push(new vscode.CodeLens(
 			new vscode.Range(position, position),
 			{
-				title: 'Unescape',
+				title: 'Peek unescaped',
 				command: commandId,
 				arguments: [document.uri, document.positionAt(node.offset)],
 			},

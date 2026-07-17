@@ -9,16 +9,30 @@
   "categories": [
     "Other"
   ],
-  "activationEvents": [],
+  "activationEvents": [
+    "onLanguage:json",
+    "onLanguage:jsonc",
+    "onLanguage:jsonl"
+  ],
   "main": "./out/extension.js",
   "contributes": {
     "commands": [
       {
         "command": "peek-unescaped-json.peek",
-        "title": "Unescape JSON and peek",
+        "title": "Peek unescaped",
         "category": "Peek unescaped json"
       }
-    ]
+    ],
+    "configuration": {
+      "title": "Peek unescaped JSON",
+      "properties": {
+        "peek-unescaped-json.showUnescapeButton": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the Peek unescaped CodeLens above escaped JSON properties."
+        }
+      }
+    }
   },
   "scripts": {
     "vscode:prepublish": "npm run compile",

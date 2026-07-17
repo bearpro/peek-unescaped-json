@@ -7,21 +7,21 @@ import { createUnescapeCodeLenses } from '../extension';
 // import * as myExtension from '../../extension';
 
 suite('Extension Test Suite', () => {
-	test('provides Unescape only for embedded JSON objects and arrays', async () => {
+	test('provides Peek unescaped only for embedded JSON objects and arrays', async () => {
 		const document = await vscode.workspace.openTextDocument({
 			content: '{"payload":"{\\"value\\":true}","items":"[1,2]","text":"plain","number":"1","broken":"{"}',
 			language: 'json',
 		});
 		const lenses = createUnescapeCodeLenses(document);
 
-		assert.deepStrictEqual(lenses.map(lens => lens.command?.title), ['Unescape', 'Unescape']);
+		assert.deepStrictEqual(lenses.map(lens => lens.command?.title), ['Peek unescaped', 'Peek unescaped']);
 		assert.deepStrictEqual(lenses.map(lens => lens.command?.command), [
 			'peek-unescaped-json.peek',
 			'peek-unescaped-json.peek',
 		]);
 	});
 
-	test('hides Unescape CodeLens when the setting is disabled', async () => {
+	test('hides Peek unescaped CodeLens when the setting is disabled', async () => {
 		const document = await vscode.workspace.openTextDocument({
 			content: '{"payload":"{}"}',
 			language: 'json',
